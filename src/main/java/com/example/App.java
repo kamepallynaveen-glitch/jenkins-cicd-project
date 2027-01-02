@@ -1,3 +1,4 @@
+
 package com.example;
 
 public class App {
@@ -13,5 +14,8 @@ public class App {
         System.out.println("================================");
 
         System.out.println(getMessage());
+
+        System.out.println("GitHub Webhook Test: Automatic Build Triggered!");
     }
 }
+
